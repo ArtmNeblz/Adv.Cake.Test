@@ -1,0 +1,17 @@
+{
+    "name": "artempadavan/adv.cake.test",
+    "autoload": {
+        "psr-4": {
+            "Artempadavan\\AdvCakeTest\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ArtmNeblz",
+            "email": "artem@ruport.ru"
+        }
+    ],
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    }
+}
